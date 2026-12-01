@@ -12,7 +12,7 @@ This profile is where I share my analytics projects, dashboards, and things I'm 
 🔭Tools & Tech
 
 
-Python, SQL, Power BI, Excel
+Python, SQL, Power BI, Excel 
 Pandas, NumPy, Matplotlib
 Google Gemini AI, Streamlit, SQLite
 
